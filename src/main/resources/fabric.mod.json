@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tabfix",
+  "version": "1.0.0",
+  "name": "Tab Offhand Fix",
+  "description": "Keeps Tab working as the swap-offhand key in inventory screens on 26.4+.",
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["tabfix.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~26.4",
+    "java": ">=25"
+  }
+}
